@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Airbnb-inspired palette expressed as shadcn/ui tokens (HSL, no hsl() wrapper). */
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 13%;          /* #222222 */
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 13%;
+    --primary: 351 100% 61%;         /* #FF385C "Rausch" */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 97%;           /* #F7F7F7 */
+    --secondary-foreground: 0 0% 13%;
+    --muted: 0 0% 97%;
+    --muted-foreground: 0 0% 44%;    /* #717171 */
+    --accent: 0 0% 95%;
+    --accent-foreground: 0 0% 13%;
+    --destructive: 0 84% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 87%;              /* #DDDDDD */
+    --input: 0 0% 69%;               /* #B0B0B0 */
+    --ring: 0 0% 13%;
+    --radius: 12px;
+  }
+
+  .dark:root {
+    --background: 0 0% 7%;
+    --foreground: 0 0% 98%;
+    --card: 0 0% 10%;
+    --card-foreground: 0 0% 98%;
+    --primary: 351 100% 61%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 15%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 64%;
+    --accent: 0 0% 18%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 63% 45%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 20%;
+    --input: 0 0% 25%;
+    --ring: 0 0% 83%;
+  }
+}
