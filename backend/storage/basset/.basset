@@ -1,0 +1,56 @@
+{
+    "/home/user/barber-reservation/backend/vendor/backpack/theme-tabler/resources/assets/css/style.css": {
+        "asset_name": "/home/user/barber-reservation/backend/vendor/backpack/theme-tabler/resources/assets/css/style.css",
+        "asset_path": "/home/user/barber-reservation/backend/vendor/backpack/theme-tabler/resources/assets/css/style.css",
+        "asset_disk_path": "basset/vendor/backpack/theme-tabler/resources/assets/css/style.css",
+        "asset_attributes": []
+    },
+    "/home/user/barber-reservation/backend/vendor/backpack/theme-tabler/resources/assets/css/color-adjustments.css": {
+        "asset_name": "/home/user/barber-reservation/backend/vendor/backpack/theme-tabler/resources/assets/css/color-adjustments.css",
+        "asset_path": "/home/user/barber-reservation/backend/vendor/backpack/theme-tabler/resources/assets/css/color-adjustments.css",
+        "asset_disk_path": "basset/vendor/backpack/theme-tabler/resources/assets/css/color-adjustments.css",
+        "asset_attributes": []
+    },
+    "/home/user/barber-reservation/backend/vendor/backpack/crud/src/resources/assets/css/common.css": {
+        "asset_name": "/home/user/barber-reservation/backend/vendor/backpack/crud/src/resources/assets/css/common.css",
+        "asset_path": "/home/user/barber-reservation/backend/vendor/backpack/crud/src/resources/assets/css/common.css",
+        "asset_disk_path": "basset/vendor/backpack/crud/src/resources/assets/css/common.css",
+        "asset_attributes": []
+    },
+    "/home/user/barber-reservation/backend/vendor/backpack/theme-tabler/resources/assets/css/skins/backpack-color-palette.css": {
+        "asset_name": "/home/user/barber-reservation/backend/vendor/backpack/theme-tabler/resources/assets/css/skins/backpack-color-palette.css",
+        "asset_path": "/home/user/barber-reservation/backend/vendor/backpack/theme-tabler/resources/assets/css/skins/backpack-color-palette.css",
+        "asset_disk_path": "basset/vendor/backpack/theme-tabler/resources/assets/css/skins/backpack-color-palette.css",
+        "asset_attributes": []
+    },
+    "/home/user/barber-reservation/backend/vendor/backpack/theme-tabler/resources/assets/css/skins/glass.css": {
+        "asset_name": "/home/user/barber-reservation/backend/vendor/backpack/theme-tabler/resources/assets/css/skins/glass.css",
+        "asset_path": "/home/user/barber-reservation/backend/vendor/backpack/theme-tabler/resources/assets/css/skins/glass.css",
+        "asset_disk_path": "basset/vendor/backpack/theme-tabler/resources/assets/css/skins/glass.css",
+        "asset_attributes": []
+    },
+    "/home/user/barber-reservation/backend/vendor/backpack/theme-tabler/resources/assets/css/skins/fuzzy-background.css": {
+        "asset_name": "/home/user/barber-reservation/backend/vendor/backpack/theme-tabler/resources/assets/css/skins/fuzzy-background.css",
+        "asset_path": "/home/user/barber-reservation/backend/vendor/backpack/theme-tabler/resources/assets/css/skins/fuzzy-background.css",
+        "asset_disk_path": "basset/vendor/backpack/theme-tabler/resources/assets/css/skins/fuzzy-background.css",
+        "asset_attributes": []
+    },
+    "/home/user/barber-reservation/backend/vendor/backpack/crud/src/resources/assets/js/common.js": {
+        "asset_name": "/home/user/barber-reservation/backend/vendor/backpack/crud/src/resources/assets/js/common.js",
+        "asset_path": "/home/user/barber-reservation/backend/vendor/backpack/crud/src/resources/assets/js/common.js",
+        "asset_disk_path": "basset/vendor/backpack/crud/src/resources/assets/js/common.js",
+        "asset_attributes": []
+    },
+    "/home/user/barber-reservation/backend/vendor/backpack/theme-tabler/resources/assets/js/tabler.js": {
+        "asset_name": "/home/user/barber-reservation/backend/vendor/backpack/theme-tabler/resources/assets/js/tabler.js",
+        "asset_path": "/home/user/barber-reservation/backend/vendor/backpack/theme-tabler/resources/assets/js/tabler.js",
+        "asset_disk_path": "basset/vendor/backpack/theme-tabler/resources/assets/js/tabler.js",
+        "asset_attributes": []
+    },
+    "/home/user/barber-reservation/backend/vendor/backpack/crud/src/resources/assets/img/spinner.svg": {
+        "asset_name": "/home/user/barber-reservation/backend/vendor/backpack/crud/src/resources/assets/img/spinner.svg",
+        "asset_path": "/home/user/barber-reservation/backend/vendor/backpack/crud/src/resources/assets/img/spinner.svg",
+        "asset_disk_path": "basset/vendor/backpack/crud/src/resources/assets/img/spinner.svg",
+        "asset_attributes": []
+    }
+}
